@@ -55,7 +55,7 @@ namespace Parser
                 foreach (var card in cards)
                 {
                     var TitleNode = card.SelectSingleNode(".//a");
-                    var DescNode = card.SelectSingleNode(".//div[contains(@class, 'col')]/div");
+                    var DescNode = card.SelectSingleNode(".//div[contains(@class, 'col') and contains(@class, 'd-flex') and contains(@class, 'flex-column')]/div");
                     var DateNode = card.SelectSingleNode(".//small[contains(@class, 'text-muted') and contains(@class, 'mb-2')]");
 
                     if (TitleNode == null || DescNode == null || DateNode == null)
