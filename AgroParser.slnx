@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="Common/Common.csproj" />
+  <Project Path="Termnal/Termnal.csproj" Id="601db2b8-6f6a-4892-9740-577cd1748a5b" />
 </Solution>
